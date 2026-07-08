@@ -1,0 +1,10 @@
+body {
+    background-color:coral;
+    font-family:monospace;
+    text-align: center;
+    padding:30px;
+}
+
+.hr {
+    width: 3px;;
+}
